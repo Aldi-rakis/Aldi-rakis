@@ -7,7 +7,7 @@
 
 - 👯 I’m looking to collaborate on **Project Freelance**
 
-- 👨‍💻 All of my projects are available at [https://aldirakis05.vercel.app/](https://aldirakis05.vercel.app/)
+- 👨‍💻 All of my projects are available at [https://aldirakis.vercel.app/](https://aldirakis05.vercel.app/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
