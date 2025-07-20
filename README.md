@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently looking for a job opportunity in Fullstack Development
 
-- 🌱 I’m currently learning Fullstack Developer **Laravel**
+- 🌱 I’m currently learning Fullstack Developer **React jS**,  **Next jS**, **Laravel**
 
 - 👯 I’m looking to collaborate on **Project Freelance**
 
@@ -11,7 +11,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/aldhi raqiswandri" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aldhi raqiswandri" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/aldirakis" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aldhi raqiswandri" height="30" width="40" /></a>
 <a href="https://instagram.com/aldirakis05" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aldirakis05" height="30" width="40" /></a>
 </p>
 
