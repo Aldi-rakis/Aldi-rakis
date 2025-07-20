@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Aldhi Raqiswandri</h1>
 <h3 align="center">A passionate Software Engineer and Fullstack developer</h3>
 
-- 🔭 I’m currently Internship on **PT ADHIVASINDO**
+- 🔭 I’m currently looking for a job opportunity in Fullstack Development
 
 - 🌱 I’m currently learning Fullstack Developer **Laravel**
 
