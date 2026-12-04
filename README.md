@@ -1,13 +1,17 @@
-<h1 align="center">Hi 👋, I'm Aldhi Raqiswandri</h1>
-<h3 align="center">A passionate Software Engineer and Fullstack developer</h3>
+ <h1 align="center">Hi 👋, I'm Aldhi Raqiswandri</h1>
+<h3 align="center">Software Engineer | Fullstack Developer</h3>
 
-- 🔭 I’m currently looking for a job opportunity in Fullstack Development
+💻 Software Engineer with 3+ years of experience in software development and IT consulting.
 
-- 🌱 I’m currently learning Fullstack Developer **React jS**,  **Next jS**, **Laravel**
+🔭 Currently working on enterprise applications, developing and maintaining scalable web and mobile solutions.
 
-- 👯 I’m looking to collaborate on **Project Freelance**
+🛠️ Experienced in React.js, React Native, Laravel, Node.js, Golang, PHP, and JavaScript.
 
-- 👨‍💻 All of my projects are available at [https://aldirakis.vercel.app/](https://aldirakis05.vercel.app/)
+☁️ Familiar with AWS, AWS Lambda, Docker, CI/CD, REST APIs, MySQL, PostgreSQL, and MongoDB.
+
+🤝 Open to collaborating on interesting projects and freelance opportunities.
+
+👨‍💻 All of my projects are available at https://aldirakis.vercel.app
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
